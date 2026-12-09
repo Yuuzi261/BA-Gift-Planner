@@ -6742,5 +6742,29 @@
         "xl": [12]
       }
     }
+  },
+  {
+    "id": 282,
+    "gid": 10155,
+    "school": "Trinity",
+    "attackType": "Explosive",
+    "defenseType": "Light",
+    "weapon": "AR",
+    "position": "MIDDLE",
+    "type": 0,
+    "role": ["Dealer"],
+    "rarity": 3,
+    "obtainMethod": "Regular",
+    "favor": {
+      "sr": {
+        "m": [3, 4, 15, 23, 28, 32],
+        "l": [9],
+        "xl": []
+      },
+      "ssr": {
+        "l": [8],
+        "xl": [1]
+      }
+    }
   }
 ]
