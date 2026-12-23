@@ -6766,5 +6766,53 @@
         "xl": [1]
       }
     }
+  },
+  {
+    "id": 283,
+    "gid": 10156,
+    "school": "Trinity",
+    "attackType": "Sonic",
+    "defenseType": "Special",
+    "weapon": "SMG",
+    "position": "FRONT",
+    "type": 0,
+    "role": ["Tank"],
+    "rarity": 3,
+    "obtainMethod": "Regular",
+    "favor": {
+      "sr": {
+        "m": [18, 26, 27, 29],
+        "l": [28],
+        "xl": []
+      },
+      "ssr": {
+        "l": [],
+        "xl": [8]
+      }
+    }
+  },
+  {
+    "id": 284,
+    "gid": 20065,
+    "school": "Trinity",
+    "attackType": "Sonic",
+    "defenseType": "Heavy",
+    "weapon": "MG",
+    "position": "BACK",
+    "type": 1,
+    "role": ["Dealer"],
+    "rarity": 3,
+    "obtainMethod": "Regular",
+    "favor": {
+      "sr": {
+        "m": [5],
+        "l": [31],
+        "xl": []
+      },
+      "ssr": {
+        "l": [6],
+        "xl": [9]
+      }
+    }
   }
 ]
